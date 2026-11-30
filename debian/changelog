@@ -1,3 +1,11 @@
+kubeos-kubernetes (1.37.2-4) trixie; urgency=medium
+
+  * Relicensed to AGPL-3.0: this package's own code is now under the GNU Affero
+    General Public License version 3, full text in debian/copyright. Third-party
+    content it redistributes keeps its own licence (see the Files stanzas).
+
+ -- KubeOS <mail@kubeos.in>  Mon, 30 Nov 2026 19:31:40 +0530
+
 kubeos-kubernetes (1.37.2-3) trixie; urgency=medium
 
   * Add the #DEBHELPER# marker to postinst. Without it dh_installdeb silently inserts no
