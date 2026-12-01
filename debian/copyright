@@ -2,6 +2,9 @@ Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
 Upstream-Name: KubeOS
 Upstream-Contact: https://kubeos.in/
 Source: https://github.com/kubeos/KubeOS-Linux
+Comment: The kubelet, kubeadm, kubectl and kubernetes-cni debs that bin/mirror.sh
+ downloads are not part of this source package; they are the upstream Apache-2.0
+ packages, copied byte for byte.
 
 Files: *
 Copyright: KubeOS contributors

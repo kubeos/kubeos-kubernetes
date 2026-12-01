@@ -1,0 +1,13 @@
+KubeOS: kubeos-kubernetes
+Copyright 2026 KubeOS contributors
+
+This repository's own work - the metapackage in debian/, PINNED and
+bin/mirror.sh - is licensed AGPL-3.0 (see LICENSE).
+
+The kubelet, kubeadm, kubectl and kubernetes-cni debs that bin/mirror.sh
+mirrors are the upstream Kubernetes packages, licensed Apache-2.0, copied
+byte for byte. They are not part of this repository's source; their copyright
+files are installed on a node at /usr/share/doc/<package>/copyright.
+
+KubeOS is not affiliated with, endorsed by, or sponsored by the Kubernetes
+project or the Cloud Native Computing Foundation.
